@@ -1,0 +1,43 @@
+// head {
+@__nodeId__: ~"ewma_dev_adminer__main";
+// }
+
+.@{__nodeId__} {
+    flex-grow: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    > .cp {
+        height: 28px;
+        background-color: #252525;
+        flex-shrink: 0;
+    }
+
+    > .main {
+        display: flex;
+        flex-grow: 1;
+        height: ~"calc(100% - 28px)";
+
+        > .modules {
+            box-sizing: border-box;
+            flex-grow: 0;
+            flex-shrink: 0;
+
+            border-radius: 5px;
+            min-width: 250px;
+
+            .ui-resizable-e {
+                width: 10px;
+                right: -8px;
+            }
+        }
+
+        > .content {
+            flex-grow: 1;
+
+            display: flex;
+            flex-direction: column;
+        }
+    }
+}

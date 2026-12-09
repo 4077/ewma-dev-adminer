@@ -1,0 +1,118 @@
+// head {
+@__nodeId__: ~"ewma_dev_adminer__main_tables_cp";
+// }
+
+.@{__nodeId__} {
+    @buttonSize: 28px;
+
+    cursor: pointer;
+    min-height: @buttonSize;
+    position: relative;
+
+    height: @buttonSize;
+    background-color: #404040;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .left {
+        display: flex;
+
+        .toggle_location_button {
+            cursor: pointer;
+            //width: @buttonSize;
+            height: @buttonSize;
+
+            padding: 0 5px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .icon {
+                padding: 3px 6px;
+                border-radius: 2px;
+                font-size: 10px;
+
+                background-color: #505050;
+                color: #909090;
+            }
+
+            &.enabled {
+
+                &.local {
+
+                    .icon {
+                        background-color: #39a2d6;
+                        color: #ffffff;
+                    }
+                }
+
+                &.vendor {
+
+                    .icon {
+                        background-color: #ffda74;
+                        color: #4e2907;
+                    }
+                }
+            }
+
+            &:hover {
+                background-color: #5D5D5D;
+            }
+        }
+    }
+
+    .right {
+        display: flex;
+
+        .button {
+            cursor: pointer;
+            padding: 0 8px;
+            height: @buttonSize;
+
+            display: flex;
+            align-items: center;
+
+            color: #606060;
+
+            .icon {
+                font-size: 14px;
+            }
+
+            &.collapse_all {
+                position: relative;
+                width: 13px;
+
+                .icon {
+                    position: absolute;
+
+                    &.up {
+                        left: 10px;
+                        top: 14px;
+                    }
+
+                    &.down{
+                        position: absolute;
+                        left: 10px;
+                        top: 0;
+                    }
+                }
+            }
+
+            &.update_cache {
+
+            }
+
+            &:hover {
+                background-color: #292929;
+                color: #a9a9a9;
+            }
+        }
+    }
+
+    &:hover {
+
+    }
+}

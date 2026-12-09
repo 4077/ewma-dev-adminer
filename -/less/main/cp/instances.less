@@ -1,0 +1,100 @@
+// head {
+@__nodeId__: ~"ewma_dev_adminer__main_cp_instances";
+// }
+
+.@{__nodeId__} {
+    
+    > .instances_ctr {
+        display: flex;
+
+        > .instances {
+            display: flex;
+
+            > .instance {
+                position: relative;
+                background-color: #252525;
+                height: 28px;
+
+                .select_button {
+                    cursor: pointer;
+                    position: relative;
+
+                    color: #6d6d6d;
+                    padding: 7px 35px 7px 10px;
+                    height: 14px;
+
+                    &.selected {
+                        cursor: default;
+                        background-color: #313131;
+                        color: #e2e2e2;
+
+                        &:after {
+                            content: '';
+                            width: 100%;
+                            height: 2px;
+                            background: #a7a7a7;
+                            position: absolute;
+                            bottom: 0;
+                            left: 0;
+                        }
+                    }
+
+                    &:hover {
+                        color: #ffffff;
+
+                        &.selected {
+                            color: #e2e2e2;
+                        }
+                    }
+                }
+
+                .close_button {
+                    //display: none;
+                    cursor: pointer;
+                    position: absolute;
+                    right: 0;
+                    top: 0;
+
+                    width: 28px;
+                    height: 28px;
+
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    .icon {
+                        font-size: 14px;
+                        color: rgba(255, 255, 255, 0.1);
+                    }
+
+                    &:hover {
+                        background-color: rgba(255, 255, 255, 0.5);
+
+                        .icon {
+                            color: #000;
+                        }
+                    }
+                }
+
+                &:hover {
+
+                    .close_button {
+                        display: flex;
+                    }
+                }
+            }
+        }
+
+        .add_instance_button {
+            cursor: pointer;
+            color: #aaaaaa;
+            padding: 7px 15px;
+            font-weight: bold;
+            font-size: 16px;
+
+            &:hover {
+                color: #ffe800;
+            }
+        }
+    }
+}
